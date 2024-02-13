@@ -1,5 +1,18 @@
-# Title: Fake News Analyzer.
+<h1>Title: Fact Find.</h1><br>
+<img src = "https://github.com/htmw/2024S-JusticeLeague/blob/main/images/logo1.png" width = "250" height = "250"> <br>
+<h2>Project Description:</h2> 
+<h4>Fact Find is a web application designed to tackle misinformation by detecting fake news articles. The prediction model uses machine learning and deep learning algorithms to discern between genuine and deceptive information. The model analyzes textual features within news articles, headlines, or social media content and can learn patterns and associations indicative of false narratives. The web app can also create a summary of the news article if needed. 
+</h4><br>
+<h2>Team Member</h2>
 
-## Project Description: 
-### The web application is designed to tackle the misinformation by detecting any fake news article provided by the user. The Prediction model aims to leverage the power of ML algorithms & data science to discern between genuine and deceptive information, offering a proactive approach to mitigate the impact of misinformation. By analyzing textual features within news articles, headlines, or social media content, the model can learn patterns and associations indicative of false narratives.
+<div>
+<div>
+<img src = "https://github.com/htmw/2024S-JusticeLeague/blob/main/images/saurabh.jpg" width = "300px" height = "500">
+<p>Saurabh Chaudhary <br> 
+Developer <br>
+<a href = "mailto:sc12993n@pace.edu">sc12993n@pace.edu</a>
+</p>
+
+</div>
+</div>
 
