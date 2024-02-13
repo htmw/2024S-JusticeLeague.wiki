@@ -28,7 +28,7 @@
 | :------------------: | :---------------: |
 | Flask | React | 
 
-## Frameworks<br>
+## Libraries<br>
 |<img src="https://github.com/htmw/2024S-JusticeLeague/blob/main/images/tensorflow.png" width = "75px" height = "75px"> | <img src="https://github.com/htmw/2024S-JusticeLeague/blob/main/images/Scikit_learn.png" width = "75px" height = "75px"> |
 | :------------------: | :---------------: |
 | Tensorflow | scikit-learn | 
