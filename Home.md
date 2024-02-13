@@ -1,26 +1,54 @@
-<h1>Title: Fact Find.</h1><br>
+# Fact Find.
+
+***
 
 <img src = "https://github.com/htmw/2024S-JusticeLeague/blob/main/images/logo1.png" width = "250" height = "250"> <br>
-<h2>Project Description:</h2> 
-<h4>Fact Find is a web application designed to tackle misinformation by detecting fake news articles. The prediction model uses machine learning and deep learning algorithms to discern between genuine and deceptive information. The model analyzes textual features within news articles, headlines, or social media content and can learn patterns and associations indicative of false narratives. The web app can also create a summary of the news article if needed. 
-</h4><br>
-<h2>Team Member</h2>
+## Project Description:
 
-<div>
-<div style="display: inline-block; margin-right: 20px;">
-<img src = "https://github.com/htmw/2024S-JusticeLeague/blob/main/images/saurabh.jpg" width = "300px" height = "500">
-<p>Saurabh Chaudhary <br> 
-Developer <br>
-<a href = "mailto:sc12993n@pace.edu">sc12993n@pace.edu</a>
-</p>
-</div>
-<div style="display: inline-block;">
-<img src = "https://github.com/htmw/2024S-JusticeLeague/blob/main/images/kavita.jpg" width = "300px" height = "500">
-<p>Kavita <br> 
-Developer <br>
-<a href = "mailto:kk90471n@pace.edu">kk90471n@pace.edu</a>
-</p>
-</div>
+***
+### Fact Find is a web application designed to tackle misinformation by detecting fake news articles. The prediction model uses machine learning and deep learning algorithms to discern between genuine and deceptive information. The model analyzes textual features within news articles, headlines, or social media content and can learn patterns and associations indicative of false narratives. The web app can also create a summary of the news article if needed.
 
-</div>
+***
+
+## Team Member
+| <img src = "https://github.com/htmw/2024S-JusticeLeague/blob/main/images/saurabh.jpg" width = "250px" height = "500"> | <img src = "https://github.com/htmw/2024S-JusticeLeague/blob/main/images/kavita.jpg" width = "250px" height = "500"> | <img src = "https://github.com/htmw/2024S-JusticeLeague/blob/main/images/suraj.jpg" width = "250px" height = "500"> |<img src = "https://github.com/htmw/2024S-JusticeLeague/blob/main/images/sai.jpg" width = "250px" height = "500"> |
+| :-------------------------------------------------------------------: | :---------------------------------------------------------------------: | :---------------------------------------------------------------------: | :---------------------------------------------------------------------: | 
+| Saurabh Chaudhary<br>Developer<br>[sc12993n@pace.edu](mailto:sc12993n@pace.edu) | kavita Kamtekar<br>Developer<br>[kk90471n@pace.edu](mailto:kk90471n@pace.edu) | Suraj Salunke<br>Quality Analyst & Tester<br>[ss74277n@pace.edu](mailto:ss74277n@pace.edu) | Sai Tata<br>Developer<br>[st97147n@pace.edu](mailto:st97147n@pace.edu) | 
+
+***
+## Language and Tools<br>
+
+### Programming Language<br>
+| <img src= "https://github.com/htmw/2024S-JusticeLeague/blob/main/images/python.png" width = "75px" height = "75px"> | <img src="https://github.com/htmw/2024S-JusticeLeague/blob/main/images/js.png" width = "75px" height = "75px"> | <img src="https://github.com/htmw/2024S-JusticeLeague/blob/main/images/html.png" width = "75px" height = "75px"> | <img src = "https://github.com/htmw/2024S-JusticeLeague/blob/main/images/css.png" width = "75px" height = "75px"> | 
+| :----------------------: | :------------------------: | :-------------------------: | :------------------------: |
+| Python | Java Script | HTML | CSS |
+
+## Frameworks<br>
+| <img src="https://github.com/htmw/2024S-JusticeLeague/blob/main/images/flask.png" width = "75px" height = "75px"> | <img src = "https://github.com/htmw/2024S-JusticeLeague/blob/main/images/react-logo-1.png" width = "75px" height = "75px"> |
+| :------------------: | :---------------: |
+| Flask | React | 
+
+## Frameworks<br>
+|<img src="https://github.com/htmw/2024S-JusticeLeague/blob/main/images/tensorflow.png" width = "75px" height = "75px"> | <img src="https://github.com/htmw/2024S-JusticeLeague/blob/main/images/Scikit_learn.png" width = "75px" height = "75px"> |
+| :------------------: | :---------------: |
+| Tensorflow | scikit-learn | 
+
+## Database<br>
+|<img src="https://github.com/htmw/2024S-JusticeLeague/blob/main/images/sql.png" width = "75px" height = "75px">|
+| :----------: |
+| SQL |
+
+## Tools<br>
+| <img src="https://github.com/htmw/2024S-JusticeLeague/blob/main/images/GitHub.png" width = "75px" height = "75px"> | <img src="https://github.com/htmw/2024S-JusticeLeague/blob/main/images/VS_code.png" width = "75px" height = "75px"> | <img src="https://github.com/htmw/2024S-JusticeLeague/blob/main/images/jira.jpg" width = "75px" height = "75px"> |
+| :------------: | :----------: | :------------: |
+| GitHub | VS code | Jira | 
+
+
+ 
+
+
+
+
+
+
 
