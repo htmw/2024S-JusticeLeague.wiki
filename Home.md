@@ -43,6 +43,27 @@
 | :------------: | :----------: | :------------: |
 | GitHub | VS code | Jira | 
 
+***
+## Deliverables | Cs-691 | Spring 2024<br>
+## Deliverable 1 (Sprint 1)<br>
+[Presentation 1 Video](www.youtube.com) <br>
+[Download Presentation 1 Video](https://github.com/htmw/2024S-JusticeLeague/tree/main) <br>
+[Download Presentation 1 slides](https://github.com/htmw/2024S-JusticeLeague/tree/main)
+
+## Retrospective <br>
+[Sprint 1 Video](www.youtube.com) <br>
+
+## Team Work Agreement <br>
+[Download Agreement](https://github.com/htmw/2024S-JusticeLeague/tree/main)
+***
+## Personas <br>
+[View Personas](https://github.com/htmw/2024S-JusticeLeague/tree/main)
+
+
+
+
+
+
 
  
 
