@@ -65,7 +65,7 @@
 [Download Agreement](https://github.com/htmw/2024S-JusticeLeague/tree/main)
 ***
 ## Personas <br>
-[View Personas](https://github.com/htmw/2024S-JusticeLeague/tree/main)
+[View Personas](https://github.com/htmw/2024S-JusticeLeague/blob/main/Personas.pdf)
 
 
 
