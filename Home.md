@@ -11,9 +11,17 @@
 ***
 
 ## Team Member
-| <img src = "https://github.com/htmw/2024S-JusticeLeague/blob/main/images/saurabh.jpg" width = "250px" height = "500"> | <img src = "https://github.com/htmw/2024S-JusticeLeague/blob/main/images/kavita.jpg" width = "250px" height = "500"> | <img src = "https://github.com/htmw/2024S-JusticeLeague/blob/main/images/suraj.jpg" width = "250px" height = "500"> |<img src = "https://github.com/htmw/2024S-JusticeLeague/blob/main/images/sai.jpg" width = "250px" height = "500"> |
+| <img src = "https://github.com/htmw/2024S-JusticeLeague/blob/main/images/saurabh.jpg" width = "250px" height = "350"> | <img src = "https://github.com/htmw/2024S-JusticeLeague/blob/main/images/kavita.jpg" width = "250px" height = "350"> | <img src = "https://github.com/htmw/2024S-JusticeLeague/blob/main/images/suraj.jpg" width = "250px" height = "350"> |<img src = "https://github.com/htmw/2024S-JusticeLeague/blob/main/images/sai.jpg" width = "250px" height = "350"> |
 | :-------------------------------------------------------------------: | :---------------------------------------------------------------------: | :---------------------------------------------------------------------: | :---------------------------------------------------------------------: | 
 | Saurabh Chaudhary<br>Developer<br>[sc12993n@pace.edu](mailto:sc12993n@pace.edu) | kavita Kamtekar<br>Developer<br>[kk90471n@pace.edu](mailto:kk90471n@pace.edu) | Suraj Salunke<br>Quality Analyst & Tester<br>[ss74277n@pace.edu](mailto:ss74277n@pace.edu) | Sai Tata<br>Developer<br>[st97147n@pace.edu](mailto:st97147n@pace.edu) | 
+
+
+
+| <img src = "https://github.com/htmw/2024S-JusticeLeague/blob/main/images/manthan.jpg" width = "250px" height = "350"> | <img src = "https://github.com/htmw/2024S-JusticeLeague/blob/main/images/maheshwari.jpg" width = "250px" height = "350"> | <img src = "https://github.com/htmw/2024S-JusticeLeague/blob/main/images/gayatri.jpg" width = "250px" height = "350"> |<img src = "" width = "250px" height = "350"> |
+| :-------------------------------------------------------------------: | :---------------------------------------------------------------------: | :---------------------------------------------------------------------: | :---------------------------------------------------------------------: | 
+| Manthan Kale<br>Scrum Master<br>[mk84302n@pace.edu](mailto:mk84302n@pace.edu) | Maheshwari Vidyadharani<br>Developer<br>[mv49525n@pace.edu](mailto:mv49525n@pace.edu) | Gayatri Kulkarni<br>Developer<br>[gk54274n@pace.edu](mailto:gk54274n@pace.edu) | Rushabh<br>Developer<br>[@pace.edu](mailto:@pace.edu) | 
+
+
 
 ***
 ## Language and Tools<br>
