@@ -1,12 +1,12 @@
-# Fact Find.
+# Fact Finder.
 
 ***
 
-<img src = "https://github.com/htmw/2024S-JusticeLeague/blob/main/images/logo1.png" width = "250" height = "250"> <br>
+<img src = "https://github.com/htmw/2024S-JusticeLeague/blob/main/images/logo.png" width = "250" height = "250"> <br>
 ## Project Description:
 
 ***
-### Fact Find is a web application designed to tackle misinformation by detecting fake news articles. The prediction model uses machine learning and deep learning algorithms to discern between genuine and deceptive information. The model analyzes textual features within news articles, headlines, or social media content and can learn patterns and associations indicative of false narratives. The web app can also create a summary of the news article if needed.
+### Fact Finder is a web application designed to tackle misinformation by detecting fake news articles. The prediction model uses machine learning and deep learning algorithms to discern between genuine and deceptive information. The model analyzes textual features within news articles, headlines, or social media content and can learn patterns and associations indicative of false narratives. The web app can also create a summary of the news article if needed.
 
 ***
 
