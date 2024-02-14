@@ -17,9 +17,9 @@
 
 
 
-| <img src = "https://github.com/htmw/2024S-JusticeLeague/blob/main/images/manthan.jpg" width = "250px" height = "350"> | <img src = "https://github.com/htmw/2024S-JusticeLeague/blob/main/images/maheshwari.jpg" width = "250px" height = "350"> | <img src = "https://github.com/htmw/2024S-JusticeLeague/blob/main/images/gayatri.jpg" width = "250px" height = "350"> |<img src = "" width = "250px" height = "350"> |
+| <img src = "https://github.com/htmw/2024S-JusticeLeague/blob/main/images/manthan.jpg" width = "250px" height = "350"> | <img src = "https://github.com/htmw/2024S-JusticeLeague/blob/main/images/maheshwari.jpg" width = "250px" height = "350"> | <img src = "https://github.com/htmw/2024S-JusticeLeague/blob/main/images/gayatri.jpg" width = "250px" height = "350"> |<img src = "https://github.com/htmw/2024S-JusticeLeague/blob/main/images/Rushabh.jpg" width = "250px" height = "350"> |
 | :-------------------------------------------------------------------: | :---------------------------------------------------------------------: | :---------------------------------------------------------------------: | :---------------------------------------------------------------------: | 
-| Manthan Kale<br>Scrum Master<br>[mk84302n@pace.edu](mailto:mk84302n@pace.edu) | Maheshwari Vidyadharani<br>Developer<br>[mv49525n@pace.edu](mailto:mv49525n@pace.edu) | Gayatri Kulkarni<br>Developer<br>[gk54274n@pace.edu](mailto:gk54274n@pace.edu) | Rushabh<br>Developer<br>[@pace.edu](mailto:@pace.edu) | 
+| Manthan Kale<br>Scrum Master<br>[mk84302n@pace.edu](mailto:mk84302n@pace.edu) | Maheshwari Vidyadharani<br>Developer<br>[mv49525n@pace.edu](mailto:mv49525n@pace.edu) | Gayatri Kulkarni<br>Developer<br>[gk54274n@pace.edu](mailto:gk54274n@pace.edu) | Rushabh Shingala<br>Developer<br>[rs61128n@pace.edu](mailto:rs61128n@pace.edu) | 
 
 
 
@@ -54,12 +54,12 @@
 ***
 ## Deliverables | Cs-691 | Spring 2024<br>
 ## Deliverable 1 (Sprint 1)<br>
-[Presentation 1 Video](www.youtube.com) <br>
+[Presentation 1 Video](https://www.youtube.com/channel/UCd93VZGJrdc1z1gXaOVZIVw) <br>
 [Download Presentation 1 Video](https://github.com/htmw/2024S-JusticeLeague/tree/main) <br>
 [Download Presentation 1 slides](https://github.com/htmw/2024S-JusticeLeague/tree/main)
 
 ## Retrospective <br>
-[Sprint 1 Video](www.youtube.com) <br>
+[Sprint 1 Video](https://www.youtube.com/channel/UCd93VZGJrdc1z1gXaOVZIVw) <br>
 
 ## Team Work Agreement <br>
 [Download Agreement](https://github.com/htmw/2024S-JusticeLeague/tree/main)
