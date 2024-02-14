@@ -7,6 +7,8 @@
 
 ***
 ### Fact Finder is a web application designed to tackle misinformation by detecting fake news articles. The prediction model uses machine learning and deep learning algorithms to discern between genuine and deceptive information. The model analyzes textual features within news articles, headlines, or social media content and can learn patterns and associations indicative of false narratives. The web app can also create a summary of the news article if needed.
+[Project Description.pdf](https://github.com/htmw/2024S-JusticeLeague/blob/main/Project%20description/Fact%20Finder%20Project%20Description.pdf)
+[Project Description.docx](https://github.com/htmw/2024S-JusticeLeague/blob/main/Project%20description/FactFinder%20Project%20Description.docx)
 
 ***
 
@@ -62,7 +64,7 @@
 [Sprint 1 Video](https://www.youtube.com/channel/UCd93VZGJrdc1z1gXaOVZIVw) <br>
 
 ## Team Work Agreement <br>
-[Download Agreement](https://github.com/htmw/2024S-JusticeLeague/tree/main)
+[Download Agreement](https://github.com/htmw/2024S-JusticeLeague/blob/main/Team%20Agreement.pdf)
 ***
 ## Personas <br>
 [View Personas](https://github.com/htmw/2024S-JusticeLeague/blob/main/Personas.pdf)
