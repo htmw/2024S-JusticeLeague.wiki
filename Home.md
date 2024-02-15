@@ -57,8 +57,8 @@
 ## Deliverables | Cs-691 | Spring 2024<br>
 ## Deliverable 1 (Sprint 1)<br>
 [Presentation 1 Video](https://www.youtube.com/channel/UCd93VZGJrdc1z1gXaOVZIVw) <br>
-[Download Presentation 1 Video](https://github.com/htmw/2024S-JusticeLeague/tree/main) <br>
-[Download Presentation 1 slides](https://github.com/htmw/2024S-JusticeLeague/tree/main)
+[Download Presentation 1 PPT](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable1/FactFinderPPT.pptx) <br>
+[Download Presentation 1 pdf](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable1/FactFinderPresentation.pdf)
 
 ## Retrospective <br>
 [Sprint 1 Video](https://www.youtube.com/channel/UCd93VZGJrdc1z1gXaOVZIVw) <br>
