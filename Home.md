@@ -56,12 +56,13 @@
 ***
 ## Deliverables | Cs-691 | Spring 2024<br>
 ## Deliverable 1 (Sprint 1)<br>
-[Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=vWbjO2Na0-w) <br>
+[Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=vWbjO2Na0-w) <br>
 [Download Presentation 1 .PPT](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable1/FactFinderPPT.pptx) <br>
 [Download Presentation 1 .pdf](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable1/FactFinderPresentation.pdf)
 
 ## Retrospective <br>
-[Sprint 1 Video](https://www.youtube.com/watch?v=2WyFSLZ6FPU) <br>
+[ Watch Sprint 1 Video](https://www.youtube.com/watch?v=2WyFSLZ6FPU) <br>
+[Sprint 1 Video download](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable1/Sprint%201%20Retrospective.mp4)
 
 ## Team Work Agreement <br>
 [Download Agreement](https://github.com/htmw/2024S-JusticeLeague/blob/main/Team%20Agreement.pdf)
