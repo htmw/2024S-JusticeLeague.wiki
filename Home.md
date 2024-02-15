@@ -2,7 +2,7 @@
 
 ***
 
-<img src = "https://github.com/htmw/2024S-JusticeLeague/blob/main/images/logo.png" width = "250" height = "250"> <br>
+<img src = "https://github.com/htmw/2024S-JusticeLeague/blob/main/images/newlogo.JPG" width = "250" height = "250"> <br>
 ## Project Description:
 
 ***
