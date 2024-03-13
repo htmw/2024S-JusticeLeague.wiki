@@ -55,11 +55,19 @@
 
 ***
 ## Deliverables | Cs-691 | Spring 2024<br>
-## Deliverable 1 (Sprint 1)<br>
+## Sprint 1<br>
 [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=vWbjO2Na0-w) <br>
 [Download Deliverable 1 Presentation Video](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable1/Deliverable%201%20FactFinder.mp4)<br>
 [Download Presentation 1 .PPT](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable1/FactFinderPPT.pptx) <br>
 [Download Presentation 1 .pdf](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable1/FactFinderPresentation.pdf)
+
+## Sprint 2<br>
+[Watch Sprint 2 Presentation Video](https://www.youtube.com/watch?v=vWbjO2Na0-w) <br>
+[Download Deliverable 1 Presentation Video](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/compressed%20Sprint%202%20Presentation.mp4)<br>
+[Download Presentation 2 .PPT]() <br>
+[Download Presentation 2 .pdf](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/FactFinder%20Sprint%202.pdf)
+
+
 
 ## Retrospective <br>
 [ Watch Sprint 1 Video](https://www.youtube.com/watch?v=2WyFSLZ6FPU) <br>
@@ -69,7 +77,8 @@
 
 
 ## Team Work Agreement <br>
-[Download Agreement](https://github.com/htmw/2024S-JusticeLeague/blob/main/Team%20Agreement.pdf)
+[Download Team Agreement.pdf](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/Team-Agreement.pdf)<br>
+[Download Team Agreement.docx](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/Team%20Agreement.docx)
 ***
 ## Personas <br>
 [View Personas](https://github.com/htmw/2024S-JusticeLeague/blob/main/Personas.pdf)
