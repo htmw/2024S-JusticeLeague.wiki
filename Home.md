@@ -84,8 +84,12 @@
 [View Personas](https://github.com/htmw/2024S-JusticeLeague/blob/main/Personas.pdf)
 ***
 ## User Stories <br>
-[View User stories](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/User%20stories%20and%20acceptance%20criteria%20for%20sprint%202.pdf)
-[download User stories](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/User%20stories%20and%20acceptance%20criteria%20for%20sprint%202.xlsx)
+[View User stories and acceptance criteria](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/User%20stories%20and%20acceptance%20criteria%20for%20sprint%202.pdf)
+[download User stories and acceptance criteria](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/User%20stories%20and%20acceptance%20criteria%20for%20sprint%202.xlsx)
+***
+## Test Cases <br>
+[View Test cases.pdf](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/test%20cases%20sprint%202.pdf)
+[Download Test cases](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/test%20cases%20sprint%202.xlsx)
 
 
 
