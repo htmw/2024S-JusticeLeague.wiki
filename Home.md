@@ -64,7 +64,7 @@
 ## Sprint 2<br>
 [Watch Sprint 2 Presentation Video](https://www.youtube.com/watch?v=vWbjO2Na0-w) <br>
 [Download Deliverable 1 Presentation Video](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/compressed%20Sprint%202%20Presentation.mp4)<br>
-[Download Presentation 2 .PPT]() <br>
+[Download Presentation 2 .PPT](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/FactFinder%20Sprint%202%20PPT.pptx) <br>
 [Download Presentation 2 .pdf](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/FactFinder%20Sprint%202.pdf)
 
 
