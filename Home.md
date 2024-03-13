@@ -65,7 +65,7 @@
 [ Watch Sprint 1 Video](https://www.youtube.com/watch?v=2WyFSLZ6FPU) <br>
 [Sprint 1 Video download](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable1/Sprint%201%20Retrospective.mp4)<br>
 [ Watch Sprint 2 Video](https://www.youtube.com/watch?v=j3HWg_uqRrM) <br>
-[Sprint 2 Video download](https://github.com/htmw/2024S-JusticeLeague/blob/main/)<br>
+[Sprint 2 Video download](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/Sprint%202%20Retrospective.mp4)<br>
 
 
 ## Team Work Agreement <br>
