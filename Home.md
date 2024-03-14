@@ -71,8 +71,9 @@
 [Source Code](https://github.com/htmw/2024S-JusticeLeague/tree/main/source_code)
 
 ## Burndown Chart and Completed Task <br>
+[Sprint 1 Completed Tasks](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/Sprint%201%20completed%20tasks.png)<br>
 [Sprint 2 Burndown Chart](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/Burndown%20chart.png)<br>
-[Sprint 2 Completed Task](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/task%20completed.png)
+[Sprint 2 Completed Tasks](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/task%20completed.png)
 
 
 
