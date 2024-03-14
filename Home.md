@@ -71,7 +71,7 @@
 
 ## Burndown Chart and Completed Task <br>
 [Burndown Chart](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/Burndown%20chart.png)<br>
-[Completed Task]()
+[Completed Task](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/task%20completed.png)
 
 
 
