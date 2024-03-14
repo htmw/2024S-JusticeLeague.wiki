@@ -76,6 +76,11 @@
 [Sprint 2 Completed Tasks](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/task%20completed.png)
 
 
+## Product Design <br>
+
+[Product Design1](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/product_design1.jpg)<br>
+[Product Design2](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/product_design2.jpg)<br>
+
 
 ## Retrospective <br>
 [ Watch Sprint 1 Video](https://www.youtube.com/watch?v=2WyFSLZ6FPU) <br>
