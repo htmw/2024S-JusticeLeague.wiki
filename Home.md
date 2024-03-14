@@ -82,6 +82,11 @@
 [Download Team Agreement.pdf](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/Team-Agreement.pdf)<br>
 [Download Team Agreement.docx](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/Team%20Agreement.docx)
 ***
+## Architecture Diagram <br>
+[Conceptual Architecture Diagram](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/Architecture%20diagram.png)<br>
+[Sequence Diagram](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/sequence%20diagram.png)
+***
+
 ## Personas <br>
 [View Personas](https://github.com/htmw/2024S-JusticeLeague/blob/main/Personas.pdf)
 ***
