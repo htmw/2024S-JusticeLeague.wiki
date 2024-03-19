@@ -15,7 +15,7 @@
 ## Team Member
 | <img src = "https://github.com/htmw/2024S-JusticeLeague/blob/main/images/saurabh.jpg" width = "250px" height = "350"> | <img src = "https://github.com/htmw/2024S-JusticeLeague/blob/main/images/kavita.jpg" width = "250px" height = "350"> | <img src = "https://github.com/htmw/2024S-JusticeLeague/blob/main/images/suraj.jpg" width = "250px" height = "350"> |<img src = "https://github.com/htmw/2024S-JusticeLeague/blob/main/images/sai.jpg" width = "250px" height = "350"> |
 | :-------------------------------------------------------------------: | :---------------------------------------------------------------------: | :---------------------------------------------------------------------: | :---------------------------------------------------------------------: | 
-| Saurabh Chaudhary<br>Product Owner and Developer<br>[sc12993n@pace.edu](mailto:sc12993n@pace.edu) | kavita Kamtekar<br>Developer and Designer<br>[kk90471n@pace.edu](mailto:kk90471n@pace.edu) | Suraj Salunke<br>Quality Analyst & Developer<br>[ss74277n@pace.edu](mailto:ss74277n@pace.edu) | Sai Tata<br>Developer and Designer<br>[st97147n@pace.edu](mailto:st97147n@pace.edu) | 
+| Saurabh Chaudhary<br>Product Owner and Developer<br>[sc12993n@pace.edu](mailto:sc12993n@pace.edu) | Kavita Kamtekar<br>Developer and Designer<br>[kk90471n@pace.edu](mailto:kk90471n@pace.edu) | Suraj Salunke<br>Quality Analyst & Developer<br>[ss74277n@pace.edu](mailto:ss74277n@pace.edu) | Sai Tata<br>Developer and Designer<br>[st97147n@pace.edu](mailto:st97147n@pace.edu) | 
 
 
 
