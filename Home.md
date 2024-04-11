@@ -72,7 +72,7 @@
 
 ## Sprint 3<br>
 [Watch Deliverable 3 Presentation Video](https://www.youtube.com/watch?v=v40G7XinBOA) <br>
-[Download Deliverable 3 Presentation Video](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/compressed%20Sprint%202%20Presentation.mp4)<br>
+[Download Deliverable 3 Presentation Video](https://github.com/htmw/2024S-JusticeLeague/blob/main/deliverable%203/Sprint%203%20Presentation.mp4)<br>
 [Download Deliverable 3 Presentation.PPT](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/FactFinder%20Sprint%202%20PPT.pptx) <br>
 [Download Deliverable 3 Presentation.pdf](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/FactFinder%20Sprint%202.pdf)<br>
 [Watch Product Demo](https://www.youtube.com/watch?v=chfyGK7rQC0)
