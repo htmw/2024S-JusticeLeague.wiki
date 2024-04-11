@@ -117,7 +117,10 @@
 ***
 
 ## Personas <br>
-[View Personas](https://github.com/htmw/2024S-JusticeLeague/blob/main/Personas.pdf)
+[Community Activist](https://github.com/htmw/2024S-JusticeLeague/blob/main/deliverable%203/persona/Activist.jpg)
+[Small Business Owner](https://github.com/htmw/2024S-JusticeLeague/blob/main/deliverable%203/persona/BussinessOwner.jpg)
+[ Fitness Trainer](https://github.com/htmw/2024S-JusticeLeague/blob/main/deliverable%203/persona/FitnessTrainerjpg.jpg)
+
 ***
 ## User Stories <br>
 ### Sprint 2 <br>
