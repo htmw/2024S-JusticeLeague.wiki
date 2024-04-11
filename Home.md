@@ -85,8 +85,9 @@
 ## Burndown Chart and Completed Task <br>
 [Sprint 1 Completed Tasks](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/Sprint%201%20completed%20tasks.png)<br>
 [Sprint 2 Burndown Chart](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/Burndown%20chart.png)<br>
+[Sprint 2 Completed Tasks](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/task%20completed.png)<br>
+[Sprint 3 Burndown Chart](https://github.com/htmw/2024S-JusticeLeague/blob/main/deliverable%203/Sprint%203%20BurnDown%20Chart.png)<br>
 [Sprint 2 Completed Tasks](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/task%20completed.png)
-
 
 ## Product Design <br>
 
