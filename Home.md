@@ -124,16 +124,16 @@
 [View User stories and acceptance criteria spreadsheet as PDF](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/User%20stories%20and%20acceptance%20criteria%20for%20sprint%202.pdf)<br>
 [Download User stories and acceptance criteria spreadsheet as Excel Workbook](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/User%20stories%20and%20acceptance%20criteria%20for%20sprint%202.xlsx)
 ### Sprint 3 <br>
-[View User stories and acceptance criteria spreadsheet as PDF](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/User%20stories%20and%20acceptance%20criteria%20for%20sprint%202.pdf)<br>
-[Download User stories and acceptance criteria spreadsheet as Excel Workbook](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/User%20stories%20and%20acceptance%20criteria%20for%20sprint%202.xlsx)
+[View User stories and acceptance criteria spreadsheet as PDF](https://github.com/htmw/2024S-JusticeLeague/blob/main/deliverable%203/Sprint%203%20stories%20as%20pdf.pdf)<br>
+[Download User stories and acceptance criteria spreadsheet as Excel Workbook](https://github.com/htmw/2024S-JusticeLeague/blob/main/deliverable%203/sprint%203%20stories%20as%20excel.xlsx)
 ***
 ## Test Cases <br>
 ### Sprint 2 <br>
 [View Test cases spreadsheet as PDF.pdf](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/Sprint%202%20test%20Cases.pdf)<br>
 [Download Test cases spreadsheet as Excel Workbook](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/test%20cases%20sprint%202.xlsx)
 ### Sprint 3 <br>
-[View Test cases spreadsheet as PDF.pdf](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/Sprint%202%20test%20Cases.pdf)<br>
-[Download Test cases spreadsheet as Excel Workbook](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/test%20cases%20sprint%202.xlsx)
+[View Test cases spreadsheet as PDF.pdf](https://github.com/htmw/2024S-JusticeLeague/blob/main/deliverable%203/Sprint%203%20test%20cases%20as%20pdf.pdf)<br>
+[Download Test cases spreadsheet as Excel Workbook](https://github.com/htmw/2024S-JusticeLeague/blob/main/deliverable%203/Sprint%203%20Test%20cases%20as%20excel.xlsx)
 
 
 
