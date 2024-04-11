@@ -95,6 +95,7 @@
 [Product Design2](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/product_design2.jpg)<br>
 
 
+
 ## Retrospective <br>
 [ Watch Sprint 1 Retrospective Video](https://www.youtube.com/watch?v=2WyFSLZ6FPU) <br>
 [Sprint 1 Retrospective Video download](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable1/Sprint%201%20Retrospective.mp4)<br><br>
@@ -119,14 +120,20 @@
 [View Personas](https://github.com/htmw/2024S-JusticeLeague/blob/main/Personas.pdf)
 ***
 ## User Stories <br>
-### Sprint 1 <br>
+### Sprint 2 <br>
+[View User stories and acceptance criteria](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/User%20stories%20and%20acceptance%20criteria%20for%20sprint%202.pdf)
+[download User stories and acceptance criteria](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/User%20stories%20and%20acceptance%20criteria%20for%20sprint%202.xlsx)
+### Sprint 3 <br>
 [View User stories and acceptance criteria](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/User%20stories%20and%20acceptance%20criteria%20for%20sprint%202.pdf)
 [download User stories and acceptance criteria](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/User%20stories%20and%20acceptance%20criteria%20for%20sprint%202.xlsx)
 ***
 ## Test Cases <br>
+### Sprint 2 <br>
 [View Test cases.pdf](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/Sprint%202%20test%20Cases.pdf)
 [Download Test cases](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/test%20cases%20sprint%202.xlsx)
-
+### Sprint 3 <br>
+[View Test cases.pdf](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/Sprint%202%20test%20Cases.pdf)
+[Download Test cases](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/test%20cases%20sprint%202.xlsx)
 
 
 
