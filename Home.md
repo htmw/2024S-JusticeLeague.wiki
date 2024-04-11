@@ -70,6 +70,15 @@
 [Download Product Demo](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/demo%20video.MP4)<br>
 [Source Code](https://github.com/htmw/2024S-JusticeLeague/tree/main/source_code)
 
+## Sprint 3<br>
+[Watch Deliverable 3 Presentation Video](https://www.youtube.com/watch?v=Uh3PPXPe8Zw) <br>
+[Download Deliverable 3 Presentation Video](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/compressed%20Sprint%202%20Presentation.mp4)<br>
+[Download Deliverable 3 Presentation.PPT](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/FactFinder%20Sprint%202%20PPT.pptx) <br>
+[Download Deliverable 3 Presentation.pdf](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/FactFinder%20Sprint%202.pdf)<br>
+[Watch Product Demo](https://www.youtube.com/watch?v=chfyGK7rQC0)
+[Download Product Demo](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/demo%20video.MP4)<br>
+[Source Code](https://github.com/htmw/2024S-JusticeLeague/tree/main/source_code)
+
 ## Burndown Chart and Completed Task <br>
 [Sprint 1 Completed Tasks](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/Sprint%201%20completed%20tasks.png)<br>
 [Sprint 2 Burndown Chart](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/Burndown%20chart.png)<br>
