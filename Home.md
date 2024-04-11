@@ -119,7 +119,7 @@
 [View Personas](https://github.com/htmw/2024S-JusticeLeague/blob/main/Personas.pdf)
 ***
 ## User Stories <br>
-## Sprint 1 <br>
+### Sprint 1 <br>
 [View User stories and acceptance criteria](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/User%20stories%20and%20acceptance%20criteria%20for%20sprint%202.pdf)
 [download User stories and acceptance criteria](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/User%20stories%20and%20acceptance%20criteria%20for%20sprint%202.xlsx)
 ***
