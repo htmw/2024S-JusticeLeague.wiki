@@ -129,11 +129,11 @@
 ***
 ## Test Cases <br>
 ### Sprint 2 <br>
-[View Test cases.pdf](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/Sprint%202%20test%20Cases.pdf)
-[Download Test cases](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/test%20cases%20sprint%202.xlsx)
+[View Test cases.pdf](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/Sprint%202%20test%20Cases.pdf)<br>
+[Download Test cases spreadsheet as Excel Workbook](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/test%20cases%20sprint%202.xlsx)
 ### Sprint 3 <br>
-[View Test cases.pdf](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/Sprint%202%20test%20Cases.pdf)
-[Download Test cases](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/test%20cases%20sprint%202.xlsx)
+[View Test cases.pdf](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/Sprint%202%20test%20Cases.pdf)<br>
+[Download Test cases spreadsheet as Excel Workbook](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/test%20cases%20sprint%202.xlsx)
 
 
 
