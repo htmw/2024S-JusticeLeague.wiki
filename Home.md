@@ -68,7 +68,8 @@
 [Download Deliverable 2 Presentation.pdf](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/FactFinder%20Sprint%202.pdf)<br>
 [Watch Product Demo](https://www.youtube.com/watch?v=chfyGK7rQC0)
 [Download Product Demo](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/demo%20video.MP4)<br>
-[Source Code](https://github.com/htmw/2024S-JusticeLeague/tree/main/source_code)
+[Frontend Source Code](https://github.com/htmw/2024S-JusticeLeague/tree/main/source_code/src)
+[Backend Source Code](https://github.com/htmw/2024S-JusticeLeague/tree/main/source_code/flaskApp)
 
 ## Sprint 3<br>
 [Watch Deliverable 3 Presentation Video](https://www.youtube.com/watch?v=v40G7XinBOA) <br>
