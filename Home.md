@@ -121,10 +121,10 @@
 ***
 ## User Stories <br>
 ### Sprint 2 <br>
-[View User stories and acceptance criteria spreadsheet as PDF](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/User%20stories%20and%20acceptance%20criteria%20for%20sprint%202.pdf)<br>
+[View User stories spreadsheet as PDF](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/User%20stories%20and%20acceptance%20criteria%20for%20sprint%202.pdf)<br>
 [Download User stories and acceptance criteria spreadsheet as Excel Workbook](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/User%20stories%20and%20acceptance%20criteria%20for%20sprint%202.xlsx)
 ### Sprint 3 <br>
-[View User stories and acceptance criteria spreadsheet as PDF](https://github.com/htmw/2024S-JusticeLeague/blob/main/deliverable%203/Sprint%203%20stories%20as%20pdf.pdf)<br>
+[View User stories spreadsheet as PDF](https://github.com/htmw/2024S-JusticeLeague/blob/main/deliverable%203/Sprint%203%20stories%20as%20pdf.pdf)<br>
 [Download User stories and acceptance criteria spreadsheet as Excel Workbook](https://github.com/htmw/2024S-JusticeLeague/blob/main/deliverable%203/sprint%203%20stories%20as%20excel.xlsx)
 ***
 ## Test Cases <br>
