@@ -87,7 +87,7 @@
 [Sprint 2 Burndown Chart](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/Burndown%20chart.png)<br>
 [Sprint 2 Completed Tasks](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/task%20completed.png)<br>
 [Sprint 3 Burndown Chart](https://github.com/htmw/2024S-JusticeLeague/blob/main/deliverable%203/Sprint%203%20BurnDown%20Chart.png)<br>
-[Sprint 2 Completed Tasks](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/task%20completed.png)
+[Sprint 3 Completed Tasks](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/task%20completed.png)
 
 ## Product Design <br>
 
@@ -122,10 +122,10 @@
 ## User Stories <br>
 ### Sprint 2 <br>
 [View User stories and acceptance criteria spreadsheet as PDF](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/User%20stories%20and%20acceptance%20criteria%20for%20sprint%202.pdf)<br>
-[download User stories and acceptance criteria spreadsheet as Excel Workbook](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/User%20stories%20and%20acceptance%20criteria%20for%20sprint%202.xlsx)
+[Download User stories and acceptance criteria spreadsheet as Excel Workbook](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/User%20stories%20and%20acceptance%20criteria%20for%20sprint%202.xlsx)
 ### Sprint 3 <br>
 [View User stories and acceptance criteria spreadsheet as PDF](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/User%20stories%20and%20acceptance%20criteria%20for%20sprint%202.pdf)<br>
-[download User stories and acceptance criteria spreadsheet as Excel Workbook](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/User%20stories%20and%20acceptance%20criteria%20for%20sprint%202.xlsx)
+[Download User stories and acceptance criteria spreadsheet as Excel Workbook](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/User%20stories%20and%20acceptance%20criteria%20for%20sprint%202.xlsx)
 ***
 ## Test Cases <br>
 ### Sprint 2 <br>
