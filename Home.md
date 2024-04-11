@@ -121,18 +121,18 @@
 ***
 ## User Stories <br>
 ### Sprint 2 <br>
-[View User stories and acceptance criteria](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/User%20stories%20and%20acceptance%20criteria%20for%20sprint%202.pdf)
-[download User stories and acceptance criteria](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/User%20stories%20and%20acceptance%20criteria%20for%20sprint%202.xlsx)
+[View User stories and acceptance criteria spreadsheet as PDF](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/User%20stories%20and%20acceptance%20criteria%20for%20sprint%202.pdf)<br>
+[download User stories and acceptance criteria spreadsheet as Excel Workbook](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/User%20stories%20and%20acceptance%20criteria%20for%20sprint%202.xlsx)
 ### Sprint 3 <br>
-[View User stories and acceptance criteria](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/User%20stories%20and%20acceptance%20criteria%20for%20sprint%202.pdf)
-[download User stories and acceptance criteria](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/User%20stories%20and%20acceptance%20criteria%20for%20sprint%202.xlsx)
+[View User stories and acceptance criteria spreadsheet as PDF](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/User%20stories%20and%20acceptance%20criteria%20for%20sprint%202.pdf)<br>
+[download User stories and acceptance criteria spreadsheet as Excel Workbook](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/User%20stories%20and%20acceptance%20criteria%20for%20sprint%202.xlsx)
 ***
 ## Test Cases <br>
 ### Sprint 2 <br>
-[View Test cases.pdf](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/Sprint%202%20test%20Cases.pdf)<br>
+[View Test cases spreadsheet as PDF.pdf](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/Sprint%202%20test%20Cases.pdf)<br>
 [Download Test cases spreadsheet as Excel Workbook](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/test%20cases%20sprint%202.xlsx)
 ### Sprint 3 <br>
-[View Test cases.pdf](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/Sprint%202%20test%20Cases.pdf)<br>
+[View Test cases spreadsheet as PDF.pdf](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/Sprint%202%20test%20Cases.pdf)<br>
 [Download Test cases spreadsheet as Excel Workbook](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/test%20cases%20sprint%202.xlsx)
 
 
