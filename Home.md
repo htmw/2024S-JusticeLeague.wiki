@@ -117,9 +117,9 @@
 ***
 
 ## Personas <br>
-[Community Activist](https://github.com/htmw/2024S-JusticeLeague/blob/main/deliverable%203/persona/Activist.jpg)
-[Small Business Owner](https://github.com/htmw/2024S-JusticeLeague/blob/main/deliverable%203/persona/BussinessOwner.jpg)
-[ Fitness Trainer](https://github.com/htmw/2024S-JusticeLeague/blob/main/deliverable%203/persona/FitnessTrainerjpg.jpg)
+[Community Activist](https://github.com/htmw/2024S-JusticeLeague/blob/main/deliverable%203/persona/Activist.jpg)<br>
+[Small Business Owner](https://github.com/htmw/2024S-JusticeLeague/blob/main/deliverable%203/persona/BussinessOwner.jpg)<br>
+[ Fitness Trainer](https://github.com/htmw/2024S-JusticeLeague/blob/main/deliverable%203/persona/FitnessTrainerjpg.jpg)<br>
 
 ***
 ## User Stories <br>
