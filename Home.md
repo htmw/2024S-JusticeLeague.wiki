@@ -27,10 +27,10 @@
 
 ***
 ## Project Design<br>
-<img src= "https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/Picture1.jpg" width = "250px" height = "150px">
-<img src= "https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/Picture2.jpg" width = "250px" height = "150px">
-<img src= "https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/Picture3.jpg" width = "250px" height = "150px">
-<img src= "https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/Picture4.jpg" width = "250px" height = "150px">
+| <img src= "https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/Picture1.jpg" width = "300px" height = "150px"> | <img src= "https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/Picture2.jpg" width = "300px" height = "150px"> |
+| :----------------------------------------: | :---------------------------------------------: |
+| <img src= "https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/Picture3.jpg" width = "300px" height = "150px"> | <img src= "https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/Picture4.jpg" width = "300px" height = "150px"> |
+
 
 ***
 ## Language and Tools<br>
