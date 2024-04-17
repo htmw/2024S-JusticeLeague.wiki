@@ -61,6 +61,11 @@
 | GitHub | VS code | Jira | 
 
 ***
+## FactFinder Final Artifacts<br>
+[View Technical Paper as PDF](https://github.com/htmw/2024S-JusticeLeague/blob/main/deliverable%203/Technical%20Paper%20-%20Group%20No%204.pdf)<br>
+[Download Technical Paper as Word Document](https://github.com/htmw/2024S-JusticeLeague/blob/main/deliverable%203/Technical%20Paper%20-%20Group%20No%204.docx)<br>
+
+***
 ## Deliverables | Cs-691 | Spring 2024<br>
 ## Sprint 1<br>
 [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=vWbjO2Na0-w) <br>
