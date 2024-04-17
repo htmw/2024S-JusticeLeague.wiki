@@ -26,6 +26,9 @@
 
 
 ***
+## Project Design<br>
+<img src= "https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/Picture1.jpg" width = "175px" height = "75px">
+
 ## Language and Tools<br>
 
 ### Programming Language<br>
