@@ -116,7 +116,9 @@
 [ Watch Sprint 3 Retrospective Video](https://www.youtube.com/watch?v=_vOZKkDrWGY) <br>
 [Sprint 3 Retrospective Video download](https://github.com/htmw/2024S-JusticeLeague/blob/main/deliverable%203/Sprint3%20Retrospective.mp4)<br><br>
 
-
+## Sprint 4 Planning<br>
+[Watch Sprint 4 Planning](https://www.youtube.com/watch?v=AGiWqJG0YgA)<br>
+[Download Sprint4 Planning]()
 
 ## Team Work Agreement <br>
 [Download Team Agreement.pdf](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/Team-Agreement.pdf)<br>
