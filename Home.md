@@ -118,7 +118,7 @@
 
 ## Sprint 4 Planning<br>
 [Watch Sprint 4 Planning](https://www.youtube.com/watch?v=AGiWqJG0YgA)<br>
-[Download Sprint4 Planning]()
+[Download Sprint4 Planning](https://github.com/htmw/2024S-JusticeLeague/blob/main/deliverable%203/Sprint%204%20Planning.mp4)
 
 ## Team Work Agreement <br>
 [Download Team Agreement.pdf](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/Team-Agreement.pdf)<br>
