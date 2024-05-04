@@ -92,7 +92,15 @@
 [Frontend Source Code](https://github.com/htmw/2024S-JusticeLeague/tree/main/source_code/src)
 [Backend Source Code](https://github.com/htmw/2024S-JusticeLeague/tree/main/source_code/flaskApp)
 
-
+## Sprint 4<br>
+[Watch Deliverable 4 Presentation Video](https://www.youtube.com/watch?v=v40G7XinBOA) <br>
+[Download Deliverable 4 Presentation Video](https://github.com/htmw/2024S-JusticeLeague/blob/main/deliverable%203/Sprint%203%20Presentation.mp4)<br>
+[Download Deliverable 4 Presentation.PPT](https://github.com/htmw/2024S-JusticeLeague/blob/main/deliverable%203/presentation/FactFinder%20Sprint3.pptx) <br>
+[Download Deliverable 4 Presentation.pdf](https://github.com/htmw/2024S-JusticeLeague/blob/main/deliverable%203/presentation/FactFinder%20Sprint3.pdf)<br>
+[Watch Product Demo](https://www.youtube.com/watch?v=HYKTxQoSWUI)
+[Download Product Demo](https://github.com/htmw/2024S-JusticeLeague/blob/main/deliverable%203/Sprint%203%20Demo.mp4)<br>
+[Frontend Source Code](https://github.com/htmw/2024S-JusticeLeague/tree/main/source_code/src)
+[Backend Source Code](https://github.com/htmw/2024S-JusticeLeague/tree/main/source_code/flaskApp)
 
 ## Burndown Chart and Completed Task <br>
 [Sprint 1 Completed Tasks](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/Sprint%201%20completed%20tasks.png)<br>
