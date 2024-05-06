@@ -123,6 +123,8 @@
 [Sprint 2 Retrospective Video download](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/Sprint%202%20Retrospective.mp4)<br><br>
 [ Watch Sprint 3 Retrospective Video](https://www.youtube.com/watch?v=_vOZKkDrWGY) <br>
 [Sprint 3 Retrospective Video download](https://github.com/htmw/2024S-JusticeLeague/blob/main/deliverable%203/Sprint3%20Retrospective.mp4)<br><br>
+[Watch Sprint 4 Retrospective](https://www.youtube.com/watch?v=qtTkGw5yMLI)<br>
+[Sprint 4 Retrospective Video download]()<br><br>
 
 ## Sprint 4 Planning<br>
 [Watch Sprint 4 Planning](https://www.youtube.com/watch?v=AGiWqJG0YgA)<br>
