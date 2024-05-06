@@ -151,6 +151,9 @@
 ### Sprint 3 <br>
 [View User stories spreadsheet as PDF](https://github.com/htmw/2024S-JusticeLeague/blob/main/deliverable%203/Sprint%203%20stories%20as%20pdf.pdf)<br>
 [Download User stories and acceptance criteria spreadsheet as Excel Workbook](https://github.com/htmw/2024S-JusticeLeague/blob/main/deliverable%203/sprint%203%20stories%20as%20excel.xlsx)
+### Sprint 4 <br>
+[View User stories spreadsheet as PDF](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable4/User%20Stories%20and%20Acceptance%20Criteria%20Sprint%204.pdf)<br>
+[Download User stories and acceptance criteria spreadsheet as Excel Workbook](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable4/User%20Stories%20and%20Acceptance%20Criteria%20Sprint%204.xlsx)
 ***
 
 ## Acceptance Criteria <br>
