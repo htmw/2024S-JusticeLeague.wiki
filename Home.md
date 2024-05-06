@@ -167,6 +167,9 @@
 ### Sprint 3 <br>
 [View Test cases spreadsheet as PDF.pdf](https://github.com/htmw/2024S-JusticeLeague/blob/main/deliverable%203/Sprint%203%20test%20cases%20as%20pdf.pdf)<br>
 [Download Test cases spreadsheet as Excel Workbook](https://github.com/htmw/2024S-JusticeLeague/blob/main/deliverable%203/Sprint%203%20Test%20cases%20as%20excel.xlsx)
+### Sprint 4 <br>
+[View Test cases spreadsheet as PDF.pdf](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable4/Test%20Cases%20(Sprint%204)pdf.pdf)<br>
+[Download Test cases spreadsheet as Excel Workbook](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable4/Test%20Cases%20(Sprint%204).xlsx)
 
 
 
