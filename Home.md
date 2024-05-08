@@ -68,8 +68,8 @@
 [Download FactFinder MVP Demo Video]()<br>
 
 ### Installation Manual<br>
-[View FactFinder Installation Manual as PDF](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable4/FactiFinder%20Deployment_Manual_final.pdf)<br>
-[Download FactFinder Installation Manual as Word Document](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable4/FactFinder%20Deployment_Manual_final.docx)<br>
+[View FactFinder Installation Manual as PDF](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable4/FactFinder-DeploymentManual.pdf)<br>
+[Download FactFinder Installation Manual as Word Document](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable4/FactFinder-DeploymentManual.docx)<br>
 
 ### User Manual<br>
 [View FactFinder User Manual as PDF]()<br>
