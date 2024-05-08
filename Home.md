@@ -65,7 +65,7 @@
 
 ### Final MVP Video<br>
 [Watch FactFinder MVP Demo Video](https://www.youtube.com/watch?v=1laPTV1LY9c)<br>
-[Download FactFinder MVP Demo Video]()<br>
+[Download FactFinder MVP Demo Video](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable4/FactFinder%20Final%20MVP%20demo%20video.mp4)<br>
 
 ### Installation Manual<br>
 [View FactFinder Installation Manual as PDF](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable4/FactFinder-DeploymentManual.pdf)<br>
