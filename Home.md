@@ -107,7 +107,7 @@
 [Sprint 2 Burndown Chart](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/Burndown%20chart.png)<br>
 [Sprint 2 Completed Tasks](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/task%20completed.png)<br>
 [Sprint 3 Burndown Chart](https://github.com/htmw/2024S-JusticeLeague/blob/main/deliverable%203/Sprint%203%20BurnDown%20Chart.png)<br>
-[Sprint 3 Completed Tasks](https://github.com/htmw/2024S-JusticeLeague/blob/main/deliverable%203/taskcompleted/Screenshot%202024-04-11%20173057.png)
+[Sprint 3 Completed Tasks](https://github.com/htmw/2024S-JusticeLeague/blob/main/deliverable%203/taskcompleted/Screenshot%202024-04-11%20173057.png)<br>
 [Sprint 4 Burndown Chart](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable4/Sprint%204%20Burndown.png)<br>
 [Sprint 4 Completed Tasks](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable4/Sprint%204%20tasks.png)
 
