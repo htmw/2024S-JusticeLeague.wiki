@@ -63,15 +63,15 @@
 ***
 ## FactFinder Final Artifacts<br><br>
 
-### Final MVP Video
+### Final MVP Video<br>
 [Watch FactFinder MVP Demo Video]()<br>
 [Download FactFinder MVP Demo Video]()<br>
 
-## Installation Manual
+### Installation Manual<br>
 [View FactFinder Installation Manual as PDF]()<br>
 [Download FactFinder Installation Manual as Word Document]()<br>
 
-### FactFinder Technical Paper
+### FactFinder Technical Paper<br>
 [View Technical Paper as PDF](https://github.com/htmw/2024S-JusticeLeague/blob/main/deliverable%203/Technical%20Paper%20-%20Group%20No%204.pdf)<br>
 [Download Technical Paper as Word Document](https://github.com/htmw/2024S-JusticeLeague/blob/main/deliverable%203/Technical%20Paper%20-%20Group%20No%204.docx)<br>
 
