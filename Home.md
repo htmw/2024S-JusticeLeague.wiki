@@ -97,8 +97,8 @@
 [Download Deliverable 4 Presentation Video]()<br>
 [Download Deliverable 4 Presentation.PPT]() <br>
 [Download Deliverable 4 Presentation.pdf]()<br>
-[Watch Product Demo](https://www.youtube.com/watch?v=HYKTxQoSWUI)
-[Download Product Demo](https://github.com/htmw/2024S-JusticeLeague/blob/main/deliverable%203/Sprint%203%20Demo.mp4)<br>
+[Watch Product Demo]()
+[Download Product Demo]()<br>
 [Frontend Source Code](https://github.com/htmw/2024S-JusticeLeague/tree/main/source_code/src)
 [Backend Source Code](https://github.com/htmw/2024S-JusticeLeague/tree/main/source_code/flaskApp)
 
