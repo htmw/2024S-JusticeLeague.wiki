@@ -53,7 +53,7 @@
 ## Database<br>
 |<img src="https://github.com/htmw/2024S-JusticeLeague/blob/main/images/Postgresql_elephant.svg.png" width = "75px" height = "75px">|
 | :----------: |
-| Postgresql |
+| FireBase |
 
 ## Tools<br>
 | <img src="https://github.com/htmw/2024S-JusticeLeague/blob/main/images/GitHub.png" width = "75px" height = "75px"> | <img src="https://github.com/htmw/2024S-JusticeLeague/blob/main/images/VS_code.png" width = "75px" height = "75px"> | <img src="https://github.com/htmw/2024S-JusticeLeague/blob/main/images/jira.jpg" width = "75px" height = "75px"> |
