@@ -157,7 +157,8 @@
 ## Diagrams <br>
 [Conceptual Architecture Diagram](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/Architecture%20diagram.png)<br>
 [Sequence Diagram](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/sequence%20diagram.png)<br>
-[ER Diagram](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/ER%20diagram.png)
+[ER Diagram](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/ER%20diagram.png)<br>
+[Class Diagram](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable%202/class_diagram.png)
 ***
 
 ## Personas <br>
