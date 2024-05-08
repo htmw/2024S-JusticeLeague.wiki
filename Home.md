@@ -64,7 +64,7 @@
 ## FactFinder Final Artifacts<br><br>
 
 ### Final MVP Video<br>
-[Watch FactFinder MVP Demo Video]()<br>
+[Watch FactFinder MVP Demo Video](https://www.youtube.com/watch?v=1laPTV1LY9c)<br>
 [Download FactFinder MVP Demo Video]()<br>
 
 ### Installation Manual<br>
