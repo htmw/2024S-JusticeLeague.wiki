@@ -76,7 +76,7 @@
 [Download FactFinder User Manual as Word Document]()<br>
 
 ### API Documentation<br>
-[View API Documentation as PDF](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable4/Flask%20API%20Documentation.pdf)<br>
+[View API Documentation as PDF](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable4/Flask%20API%20Documentation%20.pdf)<br>
 [Download API Documentation as Word Document](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable4/Flask%20API%20Documentation.docx)<br>
 
 ### FactFinder Technical Paper<br>
