@@ -75,6 +75,10 @@
 [View FactFinder User Manual as PDF]()<br>
 [Download FactFinder User Manual as Word Document]()<br>
 
+### API Documentation<br>
+[View API Documentation as PDF]()<br>
+[Download API Documentation as Word Document]()<br>
+
 ### FactFinder Technical Paper<br>
 [View Technical Paper as PDF](https://github.com/htmw/2024S-JusticeLeague/blob/main/deliverable%203/Technical%20Paper%20-%20Group%20No%204.pdf)<br>
 [Download Technical Paper as Word Document](https://github.com/htmw/2024S-JusticeLeague/blob/main/deliverable%203/Technical%20Paper%20-%20Group%20No%204.docx)<br>
