@@ -61,7 +61,9 @@
 | GitHub | VS code | Jira | 
 
 ***
-## FactFinder Final Artifacts<br>
+## FactFinder Final Artifacts<br><br>
+
+### FactFinder Technical Paper
 [View Technical Paper as PDF](https://github.com/htmw/2024S-JusticeLeague/blob/main/deliverable%203/Technical%20Paper%20-%20Group%20No%204.pdf)<br>
 [Download Technical Paper as Word Document](https://github.com/htmw/2024S-JusticeLeague/blob/main/deliverable%203/Technical%20Paper%20-%20Group%20No%204.docx)<br>
 
