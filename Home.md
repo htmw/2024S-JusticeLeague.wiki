@@ -113,8 +113,8 @@
 ## Sprint 4<br>
 [Watch Deliverable 4 Presentation Video]() <br>
 [Download Deliverable 4 Presentation Video]()<br>
-[Download Deliverable 4 Presentation.PPT]() <br>
-[Download Deliverable 4 Presentation.pdf]()<br>
+[Download Deliverable 4 Presentation.PPT](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable4/FactFinder%20Sprint%204.pptx) <br>
+[Download Deliverable 4 Presentation.pdf](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable4/FactFinder%20Sprint%204.pdf)<br>
 [Watch Product Demo](https://www.youtube.com/watch?v=1laPTV1LY9c)
 [Download Product Demo](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable4/FactFinder%20Final%20MVP%20demo%20video.mp4)<br>
 [Frontend Source Code](https://github.com/htmw/2024S-JusticeLeague/tree/main/source_code/src)
