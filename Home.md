@@ -72,8 +72,8 @@
 [Download FactFinder Installation Manual as Word Document](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable4/FactFinder-DeploymentManual.docx)<br>
 
 ### User Manual<br>
-[View FactFinder User Manual as PDF]()<br>
-[Download FactFinder User Manual as Word Document]()<br>
+[View FactFinder User Manual as PDF](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable4/User%20Manual%20-%20Justice%20League.pdf)<br>
+[Download FactFinder User Manual as Word Document](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable4/User%20Manual%20-%20Justice%20League.docx)<br>
 
 ### API Documentation<br>
 [View API Documentation as PDF](https://github.com/htmw/2024S-JusticeLeague/blob/main/Deliverable4/Flask%20API%20Documentation%20.pdf)<br>
